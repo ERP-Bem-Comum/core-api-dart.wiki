@@ -1,1 +1,0 @@
-Rodapé do spike.

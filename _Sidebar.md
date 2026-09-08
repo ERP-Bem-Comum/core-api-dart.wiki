@@ -1,4 +1,0 @@
-### Navegação
-
-- [[Home]]
-- [[Spike-Capacidades]]
